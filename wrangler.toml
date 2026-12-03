@@ -5,7 +5,7 @@ compatibility_date = "2025-11-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "meridian-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "30ec6af9-7578-47ff-a147-a256b9255e99"
 
 # Configure secrets with:
 #   wrangler secret put STAFF_PASSCODE
