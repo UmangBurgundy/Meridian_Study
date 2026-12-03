@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff Dashboard | Meridian Study Co.</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top"><nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="/"><span class="mark" aria-hidden="true">M</span><span>Meridian<span class="brand-sub">STUDY CO.</span></span></a>
+<div class="actions">
+  <a class="quiet" href="/">View website</a>
+  <button id="logout-btn" class="button small secondary" type="button" hidden>Sign out</button>
+</div>
+</nav></header>
+<main class="wrap dashboard">
+<p class="eyebrow">STAFF DASHBOARD</p>
+<h1>Class enquiries &amp; batches</h1>
+
+<section id="login-panel" class="login-card" hidden>
+  <h2>Staff sign-in</h2>
+  <p>Enter your staff passcode to view enquiries, update follow-ups, and edit batch timings or fees.</p>
+  <form id="login-form">
+    <label>Staff passcode<input name="passcode" type="password" autocomplete="current-password" required></label>
+    <button class="button" type="submit">Sign in</button>
+    <p id="login-status" role="status" hidden></p>
+  </form>
+</section>
+
+<div id="dashboard-panel" hidden>
+  <div class="toolbar">
+    <label>Search<input id="search" type="search" placeholder="Name, phone, or notes…"></label>
+    <label>Filter by status
+      <select id="filter">
+        <option>All</option>
+        <option>New</option>
+        <option>Contacted</option>
+        <option>Follow-up Scheduled</option>
+        <option>Enrolled</option>
+        <option>Not Interested</option>
+      </select>
+    </label>
+    <button id="refresh" class="button small" type="button">Refresh</button>
+    <a id="export-csv" class="button small secondary" href="/api/enquiries/export">Export CSV</a>
+  </div>
+
+  <p id="dashboard-status" role="status">Loading enquiries…</p>
+  <div class="table-scroll">
+    <table id="enquiries" hidden>
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Phone</th>
+          <th scope="col">Batch</th>
+          <th scope="col">Received (IST)</th>
+          <th scope="col">Status</th>
+          <th scope="col">Notes</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <section class="courses-admin">
+    <p class="eyebrow">WEBSITE CONTENT</p>
+    <h2>Batches &amp; fees</h2>
+    <p>Changes saved here update the public website immediately.</p>
+    <div id="courses-editor" class="cards"></div>
+  </section>
+</div>
+</main>
+</body></html>

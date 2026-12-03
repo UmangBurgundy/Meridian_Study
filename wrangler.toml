@@ -1,0 +1,17 @@
+name = "meridian-study-co"
+main = "dist/server/index.js"
+compatibility_date = "2025-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "meridian-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Configure secrets with:
+#   wrangler secret put STAFF_PASSCODE
+#   wrangler secret put AUTH_SECRET
+# Optional integrations:
+#   wrangler secret put RESEND_API_KEY
+#   wrangler secret put NOTIFY_EMAIL
+#   wrangler secret put WEBHOOK_URL
+#   wrangler secret put TURNSTILE_SECRET_KEY
