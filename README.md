@@ -1,6 +1,11 @@
 # Meridian Study Co.
 
-Coaching centre website template with a public enquiry form, spam protection, lead notifications, and an unlisted staff CRM dashboard (`/staff`).
+Coaching centre website template with a public enquiry form, spam protection, lead notifications, and a staff CRM dashboard (`/staff`).
+
+## Live Demo
+
+- **Public Website:** https://meridian-study-co.umangjain1708.workers.dev/
+- **Staff CRM Dashboard:** https://meridian-study-co.umangjain1708.workers.dev/staff *(passcode-protected)*
 
 ## Features
 
